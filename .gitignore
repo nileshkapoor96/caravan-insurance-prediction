@@ -216,3 +216,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# --- Custom additions for this project ---
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local data files (keep datasets out of repo)
+data/*.csv
+data/*.xlsx
+data/*.zip
+data/*.json
+
+# Logs and temp files
+*.log
+*.tmp
