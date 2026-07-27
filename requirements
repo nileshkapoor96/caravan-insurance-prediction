@@ -1,0 +1,14 @@
+# Core libraries
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+xgboost
+
+# Optional: if you used Jupyter/Colab notebooks
+jupyter
