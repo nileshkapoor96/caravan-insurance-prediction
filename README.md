@@ -5,13 +5,23 @@ Predicting caravan insurance purchase likelihood using machine learning.
 ---
 
 ## Overview
+
 This project analyzes customer data to predict whether a client will purchase caravan insurance.  
 The goal is to build a reliable model that helps insurance companies improve marketing efficiency and customer targeting.
 
 ---
 
 ## Dataset
-- Source: [Caravan Insurance Challenge (CoIL 2000) on Kaggle]  (https://www.kaggle.com/datasets/uciml/caravan-insurance-challenge)
+
+To download and extract the Caravan Insurance dataset:
+
+- On **Windows**:
+  ```bat
+  download_data.bat
+  
+- On **Linux/macOS**:
+  ```bash
+  download_data.sh
 
 ---
 
@@ -24,6 +34,7 @@ The goal is to build a reliable model that helps insurance companies improve mar
 
 
 ## Tech Stack
+
 - Python (Pandas, NumPy, Scikit‑learn, Matplotlib, Seaborn, XGBoost)  
 - Jupyter/Colab for experimentation  
 - Power BI / Matplotlib for dashboards & visuals  
@@ -31,6 +42,7 @@ The goal is to build a reliable model that helps insurance companies improve mar
 ---
 
 ## Workflow
+
 1. **Data Preprocessing** → cleaning, handling missing values, feature engineering  
 2. **Exploratory Data Analysis (EDA)** → distributions, correlations, visual insights  
 3. **Modeling** → baseline logistic regression, tree‑based models (Random Forest, XGBoost)  
@@ -40,6 +52,7 @@ The goal is to build a reliable model that helps insurance companies improve mar
 ---
 
 ## Results
+
 - Baseline model: Logistic Regression  
 - Improved performance with Random Forest / XGBoost  
 - Key metrics: Accuracy, Precision, Recall, ROC‑AUC
@@ -47,7 +60,9 @@ The goal is to build a reliable model that helps insurance companies improve mar
 ---
 
 ## How to Run
+
 Clone the repo and install dependencies:
+
 ```bash
 git clone https://github.com/nileshkapoor96/caravan-insurance-prediction.git
 cd caravan-insurance-prediction
